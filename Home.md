@@ -31,7 +31,7 @@
 
     "Volunteering Hours Per Week": STRING (to integer)
 
-    "Type": STRING
+    "Type": STRING (Heritage,Family Support, Social Support, Housing, Health, Environment, Women's Support, Young people)
 
     "Latitude": STRING
 
