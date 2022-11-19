@@ -19,23 +19,23 @@
   ]
 "charities":[{
 
-    "ids": INTEGER
+    "id": INTEGER
 
-    "name": STRING
+    "charity": STRING
 
     "email": STRING
 
     "number": STRING
 
-    "Active Opportunities": "Yes"/"No" ( to binary)
+    "activeOpps": true/false
 
-    "Volunteering Hours Per Week": STRING (to integer)
+    "volHoursPerWeek": INTEGER
 
-    "Type": STRING (Heritage,Family Support, Social Support, Housing, Health, Environment, Women's Support, Young people)
+    "type": STRING (Heritage,Family Support, Social Support, Housing, Health, Environment, Women's Support, Young people)
 
-    "Latitude": STRING
+    "latitude": FLOAT
 
-    "Longitude": STRING
+    "longitude": FLOAT
 
 }]
 
