@@ -10,10 +10,33 @@
 
     "location": STRING,
 
-    "availibility": STRING,
+    "availability": STRING,
 
-    "buzz": Integer,
+    "buzz": INTEGER,
 
     "donationHistory": [DONATION OBJECTS?]
   }
-  ]}
+  ]
+"charities":[{
+
+    "ids": INTEGER
+
+    "name": STRING
+
+    "email": STRING
+
+    "number": STRING
+
+    "Active Opportunities": "Yes"/"No" ( to binary)
+
+    "Volunteering Hours Per Week": STRING (to integer)
+
+    "Type": STRING
+
+    "Latitude": STRING
+
+    "Longitude": STRING
+
+}]
+
+}
