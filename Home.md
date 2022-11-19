@@ -10,7 +10,6 @@
 
     "location": STRING,
 
-
     "availibility": STRING,
 
     "buzz": Integer,
