@@ -1,5 +1,7 @@
 {"members": [{
 
+    "id": INTEGER,
+
     "username": STRING,
 
     "name": STRING,
@@ -45,6 +47,11 @@
 
      "charity": INT
 
-}]
+}],
+
+"userCount": INT,
+
+"charityCount": INT
+
 
 }
