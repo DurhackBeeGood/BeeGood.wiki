@@ -37,6 +37,14 @@
 
     "longitude": FLOAT
 
+}],
+
+"matches":[{
+
+     "user": STRING
+
+     "charity": INT
+
 }]
 
 }
